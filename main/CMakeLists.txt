@@ -1,0 +1,19 @@
+idf_component_register(
+    SRCS
+        "main.c"
+        "sensor_task.c"
+        "fft_task.c"
+        "mqtt_task.c"
+    INCLUDE_DIRS
+        "."
+    REQUIRES
+        freertos
+        driver
+        esp_wifi
+        mqtt
+        esp_netif
+        esp_event
+        nvs_flash
+        esp_timer
+        esp_log
+)
